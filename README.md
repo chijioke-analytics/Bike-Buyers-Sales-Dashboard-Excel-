@@ -10,18 +10,23 @@ This project analyzes customer demographic and purchasing data to identify the f
 To analyze customer behavior and determine the demographic and socioeconomic factors associated with bike purchases.
 
 **Tools Used**
+
 Microsoft Excel
 Pivot Tables
 Pivot Charts
 Slicers
 IF Formula (Age Bracket)
 Data Cleaning
+
 **Business Questions**
+
 Which age group purchases the most bikes?
 Does income influence bike purchases?
 Which region has the highest bike purchase rate?
 Does commute distance affect purchasing decisions?
 Which occupations purchase bikes most frequently?
+
 **Key Insights**
+
 Middle-aged customers purchased the highest number of bikes, making them the primary target customer segment.
 Customers with higher incomes were more likely to purchase bikes, suggesting income has a positive relationship with purchasing behavior.
